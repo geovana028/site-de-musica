@@ -24,9 +24,9 @@ body {
 /* Cabeçalho */
 header {
     background-color: #2d065a86;
-    color: white;
+    color: rgb(182, 171, 221);
     padding: 20px 0;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(46, 22, 22, 0.1);
 }
 
 header h1 {
@@ -43,7 +43,7 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: rgb(136, 113, 168);
     text-decoration: none;
     transition: color 0.3s;
 }
@@ -62,7 +62,7 @@ main {
 main h2 {
     font-size: 24px;
     margin-bottom: 20px;
-    color: #f7f9fd;
+    color: #a2a2a3;
 }
 
 main h3 {
@@ -73,7 +73,7 @@ main h3 {
 
 /* Rodapé */
 footer {
-    background-color: #1f2937;
+    background-color: rgb(33, 26, 58);
     color: white;
     text-align: center;
     padding: 20px 0;
@@ -199,8 +199,8 @@ table {
 }
 
 thead {
-    background-color: #1e3a8a;
-    color: white;
+    background-color: #21144d;
+    color: rgb(199, 173, 233);
 }
 
 th {
@@ -211,11 +211,11 @@ th {
 
 td {
     padding: 15px 20px;
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: 1px solid #2f0461;
 }
 
 tbody tr:hover {
-    background-color: #f9fafb;
+    background-color: #3a0b61;
 }
 
 tbody tr:last-child td {
@@ -223,13 +223,13 @@ tbody tr:last-child td {
 }
 
 .link {
-    color: #2563eb;
+    color: #d0abe6;
     text-decoration: none;
 }
 
 .link:hover {
     text-decoration: underline;
-    color: #1e40af;
+    color: #e3e6f0;
 }
 
 /* Back Link */
@@ -246,7 +246,7 @@ tbody tr:last-child td {
 
 /* Detail Box */
 .detail-box {
-    background-color: white;
+    background-color: rgba(106, 60, 112, 0.247);
     padding: 30px;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -261,13 +261,13 @@ tbody tr:last-child td {
     display: block;
     font-size: 14px;
     font-weight: bold;
-    color: #374151;
+    color: #fafcff;
     margin-bottom: 5px;
 }
 
 .detail-item p {
     font-size: 18px;
-    color: #111827;
+    color: #9770f3;
 }
 
 .detail-actions {
@@ -328,7 +328,51 @@ tbody tr:last-child td {
     gap: 15px;
     margin-top: 30px;
 }
+.success-container {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+.success-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #16a34a;
+    color: white;
+    font-size: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
 
+.success-container h2 {
+    color: #16a34a;
+    margin-bottom: 10px;
+}
+
+.success-message {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.success-container .detail-box {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.success-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
 /* Responsividade */
 @media (max-width: 768px) {
     nav ul {

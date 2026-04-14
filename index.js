@@ -20,12 +20,18 @@ app.get("/", (req, res) => {
 app.get("/cadastro", (req, res) => {
   res.render("cadastro");
 });
-
+app.post("/cadastro", (req, res) => {
+  res.render("cadastrook");
+});
+''
 app.get("/detalhe", (req, res) => {
   res.render("detalhe");
 });
 app.get("/lista", (req, res) => {
   res.render("lista");
+});
+app.get("/artista/:detalhe", (req, res) => {
+  res.render("detalhe");
 });
 
 
