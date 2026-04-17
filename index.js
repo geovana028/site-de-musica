@@ -21,9 +21,13 @@ app.get("/cadastro", (req, res) => {
   res.render("cadastro");
 });
 app.post("/cadastro", (req, res) => {
-  res.render("cadastrook");
+  const name = req.body.nome;
+  const country = req.body.pais;
+  const year = req.body.anoInicio;
+  res.render("cadastrook", { name, country, year });
 });
-''
+
+
 app.get("/detalhe", (req, res) => {
   res.render("detalhe");
 });
